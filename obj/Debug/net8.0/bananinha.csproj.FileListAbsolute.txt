@@ -1,0 +1,14 @@
+C:\Users\10606.115\Documents\moranguinho\bananinha\bin\Debug\net8.0\bananinha.exe
+C:\Users\10606.115\Documents\moranguinho\bananinha\bin\Debug\net8.0\bananinha.deps.json
+C:\Users\10606.115\Documents\moranguinho\bananinha\bin\Debug\net8.0\bananinha.runtimeconfig.json
+C:\Users\10606.115\Documents\moranguinho\bananinha\bin\Debug\net8.0\bananinha.dll
+C:\Users\10606.115\Documents\moranguinho\bananinha\bin\Debug\net8.0\bananinha.pdb
+C:\Users\10606.115\Documents\moranguinho\bananinha\obj\Debug\net8.0\bananinha.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\10606.115\Documents\moranguinho\bananinha\obj\Debug\net8.0\bananinha.AssemblyInfoInputs.cache
+C:\Users\10606.115\Documents\moranguinho\bananinha\obj\Debug\net8.0\bananinha.AssemblyInfo.cs
+C:\Users\10606.115\Documents\moranguinho\bananinha\obj\Debug\net8.0\bananinha.csproj.CoreCompileInputs.cache
+C:\Users\10606.115\Documents\moranguinho\bananinha\obj\Debug\net8.0\bananinha.dll
+C:\Users\10606.115\Documents\moranguinho\bananinha\obj\Debug\net8.0\refint\bananinha.dll
+C:\Users\10606.115\Documents\moranguinho\bananinha\obj\Debug\net8.0\bananinha.pdb
+C:\Users\10606.115\Documents\moranguinho\bananinha\obj\Debug\net8.0\bananinha.genruntimeconfig.cache
+C:\Users\10606.115\Documents\moranguinho\bananinha\obj\Debug\net8.0\ref\bananinha.dll
